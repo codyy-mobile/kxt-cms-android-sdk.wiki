@@ -5,3 +5,5 @@
   - [初始化流程](https://github.com/codyy-mobile/kxt-cms-android-sdk/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96%E6%B5%81%E7%A8%8B)
   - [消息接收](https://github.com/codyy-mobile/kxt-cms-android-sdk/wiki/%E6%B6%88%E6%81%AF%E6%8E%A5%E6%94%B6)
   - [消息发送](https://github.com/codyy-mobile/kxt-cms-android-sdk/wiki/%E6%B6%88%E6%81%AF%E5%8F%91%E9%80%81)
+# TODO
+- [性能提升之添加索引](http://greenrobot.org/eventbus/documentation/subscriber-index/)
